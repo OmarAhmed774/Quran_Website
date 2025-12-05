@@ -1,26 +1,29 @@
-@import "tailwindcss";
-
+/* global styles */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --primary: #17cf54;
+}
+.navbar-toggler-icon {
+  background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='white' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E") !important;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
+/* RTL & base */
+html,
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: 'Amiri', 'Noto Naskh Arabic', serif;
+  background-color: #112116 !important;
+  direction: rtl;
+  text-align: right;
+}
+/* Cards & small tweaks */
+.card {
+  border-radius: 12px;
+}
+
+/* Hero background helper (optional) */
+.hero-bg {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.65)),
+    url('https://lh3.googleusercontent.com/aida-public/AB6AXuDVKm2O3XAEzmDsNWs3OybzZNYMgsYMGZHZsCtEP8l-1W8Lvq_DloSSukAeMW4TExtG-xKgqr_4_rZ7b3zjpMc8wwSnC-7fPD9R7n_zu1iGwjYBrs_zbtpjwyLMFG1etd8rzWWmUtWYHwvPhyM_MX7BhvvqVjZM_K3pe2Ax8lukRq2UAfcnXpre3WJDfPGLdWwfTQttDt5fMeAJiGbimu4sCvb00bzX2kb08cn9r0UEAyodkbqD966ioqoaI-TUcmJnxJgnc2e6VpE');
+  background-size: cover;
+  background-position: center;
+  color: #fff;
 }
